@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 26
 
-      - name: 'Install Depependencies'
+      - name: 'Install Dependencies'
         run: npm install --force
 
       - name: 'Tests'
