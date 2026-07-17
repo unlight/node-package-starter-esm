@@ -5,7 +5,7 @@ type PlainObject = Record<string, unknown>;
 const dict: PlainObject = {};
 
 /**
- * Hello function whithout parameter
+ * Hello function without parameter
  * @returns result string
  */
 export function hello(): string;

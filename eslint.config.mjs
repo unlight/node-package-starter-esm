@@ -60,7 +60,7 @@ export default defineConfig(
   },
   {
     rules: {
-      'unicorn/prevent-abbreviations': [
+      'unicorn/name-replacements': [
         'warn',
         {
           replacements: {
