@@ -9,7 +9,7 @@
     "require": ["tsconfig-paths/register"]
   },
   "compilerOptions": {
-    "target": "es2025",
+    "target": "es2024",
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "importHelpers": true,
